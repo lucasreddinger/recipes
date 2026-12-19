@@ -1,0 +1,219 @@
+\documentclass[
+    fontsize=11pt,
+    letterpaper,oneside,paper=portrait
+]{scrartcl}
+
+\usepackage[charter]{mathdesign}
+\usepackage[sups,osf]{XCharter}
+\usepackage[semibold]{sourcesanspro}
+\usepackage[scaled=1.04,varqu,varl]{inconsolata}
+
+\usepackage{microtype}
+\usepackage[x11names,svgnames,dvipsnames,table]{xcolor}
+\usepackage{hyperref}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{nicefrac}
+\usepackage{longtable}
+
+\usepackage[margin=0.75in]{geometry}
+
+%%%% METADATA  %%%% %%%% %%%% %%%%
+\newcommand{\myname}{lipidless.com}
+\newcommand{\mydate}{17~December 2026}
+\newcommand{\mytitle}{Maeun galbijjim (spicy braised short ribs)}
+\newcommand{\myurl}{https://www.lipidless.com/recipes/maeun-galbijjim}
+%%%% %%%% %%%% %%%% %%%% %%%% %%%%
+
+% links
+\hypersetup{
+  colorlinks=false,
+  pdfborderstyle={/S/S/W 0.5},
+  pdfborder={0 0 0.5},
+  allbordercolors={0.8 0.8 1}
+}
+
+% no section numbering
+\setcounter{secnumdepth}{0}
+
+% reduce paragraph vspace
+\KOMAoptions{parskip=half}
+
+% do not indent paragraphs
+\setlength{\parindent}{0pt}
+
+% section heading styling
+\addtokomafont{section}{\sffamily\Large}
+\addtokomafont{subsection}{\sffamily\large}
+
+% bold sans
+\newcommand{\sfbf}[1]{\textbf{\sffamily #1}}
+
+% bold sans with some spacing, like a compact paragraph
+\newcommand{\paragrcompact}[1]{\textbf{\sffamily #1}\quad}
+
+% shared recipe layout lengths
+\newlength{\recipeamountwidth}
+\newlength{\recipeunitwidth}
+\newlength{\recipedescnaturalwidth}
+\newlength{\recipeingredientdescwidth}
+\newlength{\recipeingredientblockwidth}
+\newlength{\recipestepwidth}
+\newlength{\recipecolumngap}
+\newlength{\recipeamountunitgap}
+\newlength{\recipeunitdescgap}
+\newlength{\recipewidthbuffer}
+\newcommand{\measuremaxwidth}[2]{
+
+  \settowidth{\dimen0}{#2}%
+  \ifdim\dimen0>#1\relax
+    #1=\dimen0\relax
+  \fi
+}
+
+\pagestyle{empty}
+\setlength{\LTleft}{0pt}
+\setlength{\LTright}{0pt}
+
+\begin{document}
+
+{\sffamily \textbf{\LARGE \mytitle} \hfill \mydate \hfill \href{\myurl}{\myname}}
+
+\vspace{\baselineskip}
+
+Korean-style spicy boneless beef short ribs, slow-cooked in the Instant Pot with gochujang, gochugaru, and Asian pear. Finished with a rich, glossy sauce thickened by reduction and the beef's natural gelatin. Freezes well. Serve over rice with \href{https://www.lipidless.com/recipes/oi-muchim}{oi muchim}.
+
+\subsection*{Steps}
+
+\renewcommand{\arraystretch}{1.15}
+\setlength{\recipecolumngap}{1.0em}
+\setlength{\recipeamountunitgap}{0.3em}
+\setlength{\recipeunitdescgap}{0.8em}
+\setlength{\recipewidthbuffer}{0.35em}
+\setlength{\recipeamountwidth}{2em}
+\setlength{\recipeunitwidth}{0pt}
+\setlength{\recipedescnaturalwidth}{0pt}
+\measuremaxwidth{\recipeamountwidth}{3.5}
+\measuremaxwidth{\recipeunitwidth}{lb}
+\measuremaxwidth{\recipedescnaturalwidth}{boneless beef chuck short ribs}
+\measuremaxwidth{\recipeamountwidth}{1}
+\measuremaxwidth{\recipeunitwidth}{Tbsp}
+\measuremaxwidth{\recipedescnaturalwidth}{neutral oil}
+\measuremaxwidth{\recipeamountwidth}{1}
+\measuremaxwidth{\recipeunitwidth}{\mbox{}}
+\measuremaxwidth{\recipedescnaturalwidth}{Asian pear, peeled and cored (or apple)}
+\measuremaxwidth{\recipeamountwidth}{8}
+\measuremaxwidth{\recipeunitwidth}{\mbox{}}
+\measuremaxwidth{\recipedescnaturalwidth}{garlic cloves}
+\measuremaxwidth{\recipeamountwidth}{1 1/2}
+\measuremaxwidth{\recipeunitwidth}{in}
+\measuremaxwidth{\recipedescnaturalwidth}{fresh ginger, peeled}
+\measuremaxwidth{\recipeamountwidth}{1/2}
+\measuremaxwidth{\recipeunitwidth}{c}
+\measuremaxwidth{\recipedescnaturalwidth}{gochujang}
+\measuremaxwidth{\recipeamountwidth}{3}
+\measuremaxwidth{\recipeunitwidth}{Tbsp}
+\measuremaxwidth{\recipedescnaturalwidth}{coarse gochugaru}
+\measuremaxwidth{\recipeamountwidth}{2}
+\measuremaxwidth{\recipeunitwidth}{Tbsp}
+\measuremaxwidth{\recipedescnaturalwidth}{fine gochugaru}
+\measuremaxwidth{\recipeamountwidth}{1/3}
+\measuremaxwidth{\recipeunitwidth}{c}
+\measuremaxwidth{\recipedescnaturalwidth}{soy sauce}
+\measuremaxwidth{\recipeamountwidth}{1/4}
+\measuremaxwidth{\recipeunitwidth}{c}
+\measuremaxwidth{\recipedescnaturalwidth}{mirin}
+\measuremaxwidth{\recipeamountwidth}{2}
+\measuremaxwidth{\recipeunitwidth}{Tbsp}
+\measuremaxwidth{\recipedescnaturalwidth}{rice vinegar}
+\measuremaxwidth{\recipeamountwidth}{2}
+\measuremaxwidth{\recipeunitwidth}{Tbsp}
+\measuremaxwidth{\recipedescnaturalwidth}{honey}
+\measuremaxwidth{\recipeamountwidth}{1}
+\measuremaxwidth{\recipeunitwidth}{tsp}
+\measuremaxwidth{\recipedescnaturalwidth}{black pepper}
+\measuremaxwidth{\recipeamountwidth}{3}
+\measuremaxwidth{\recipeunitwidth}{\mbox{}}
+\measuremaxwidth{\recipedescnaturalwidth}{Thai chiles (optional)}
+\measuremaxwidth{\recipeamountwidth}{2}
+\measuremaxwidth{\recipeunitwidth}{\mbox{}}
+\measuremaxwidth{\recipedescnaturalwidth}{yellow onions, chopped}
+\measuremaxwidth{\recipeamountwidth}{1}
+\measuremaxwidth{\recipeunitwidth}{tsp}
+\measuremaxwidth{\recipedescnaturalwidth}{Better Than Bouillon roasted beef base}
+\measuremaxwidth{\recipeamountwidth}{1/2}
+\measuremaxwidth{\recipeunitwidth}{c}
+\measuremaxwidth{\recipedescnaturalwidth}{hot water}
+\measuremaxwidth{\recipeamountwidth}{1}
+\measuremaxwidth{\recipeunitwidth}{Tbsp}
+\measuremaxwidth{\recipedescnaturalwidth}{gochujang}
+\measuremaxwidth{\recipeamountwidth}{1}
+\measuremaxwidth{\recipeunitwidth}{Tbsp}
+\measuremaxwidth{\recipedescnaturalwidth}{honey}
+\measuremaxwidth{\recipeamountwidth}{1}
+\measuremaxwidth{\recipeunitwidth}{Tbsp}
+\measuremaxwidth{\recipedescnaturalwidth}{rice vinegar}
+\measuremaxwidth{\recipeamountwidth}{1}
+\measuremaxwidth{\recipeunitwidth}{Tbsp}
+\measuremaxwidth{\recipedescnaturalwidth}{toasted sesame oil}
+\setlength{\recipeingredientdescwidth}{\dimexpr\recipedescnaturalwidth+\recipewidthbuffer\relax}
+\setlength{\recipeingredientblockwidth}{\dimexpr\recipeamountwidth+\recipeamountunitgap+\recipeunitwidth+\recipeunitdescgap+\recipeingredientdescwidth\relax}
+\ifdim\recipeingredientblockwidth>0.48\textwidth
+  \setlength{\recipeingredientblockwidth}{0.48\textwidth}
+  \setlength{\recipeingredientdescwidth}{\dimexpr\recipeingredientblockwidth-\recipeamountwidth-\recipeamountunitgap-\recipeunitwidth-\recipeunitdescgap\relax}
+\fi
+\setlength{\recipestepwidth}{\dimexpr\textwidth-\recipecolumngap-\recipeingredientblockwidth\relax}
+
+{\setlength{\parskip}{0pt}%
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{\recipestepwidth}@{\hspace{\recipecolumngap}}>{\raggedright\arraybackslash}p{\recipeingredientblockwidth}@{}}
+\toprule
+\endfirsthead
+\toprule
+\endhead
+\bottomrule
+\endfoot
+\bottomrule
+\endlastfoot
+Trim excessive external fat and cut beef into 2--3-inch chunks. Pat dry. \textit{Optional:} Brown in batches using the Instant Pot's sauté function or a cast iron pan. Do not salt separately.& \parbox[t]{\recipeingredientblockwidth}{\begin{tabular}[t]{@{}>{\raggedleft\arraybackslash}p{\recipeamountwidth}@{\hspace{\recipeamountunitgap}}>{\raggedright\arraybackslash}p{\recipeunitwidth}@{\hspace{\recipeunitdescgap}}>{\raggedright\arraybackslash}p{\recipeingredientdescwidth}@{}}%
+3.5&lb&boneless beef chuck short ribs\\
+1&Tbsp&neutral oil\\
+\end{tabular}}\tabularnewline
+\midrule
+Blend all ingredients until relatively smooth.& \parbox[t]{\recipeingredientblockwidth}{\begin{tabular}[t]{@{}>{\raggedleft\arraybackslash}p{\recipeamountwidth}@{\hspace{\recipeamountunitgap}}>{\raggedright\arraybackslash}p{\recipeunitwidth}@{\hspace{\recipeunitdescgap}}>{\raggedright\arraybackslash}p{\recipeingredientdescwidth}@{}}%
+1&\mbox{}&Asian pear, peeled and cored (or apple)\\
+8&\mbox{}&garlic cloves\\
+1 1/2&in&fresh ginger, peeled\\
+1/2&c&gochujang\\
+3&Tbsp&coarse gochugaru\\
+2&Tbsp&fine gochugaru\\
+1/3&c&soy sauce\\
+1/4&c&mirin\\
+2&Tbsp&rice vinegar\\
+2&Tbsp&honey\\
+1&tsp&black pepper\\
+3&\mbox{}&Thai chiles (optional)\\
+\end{tabular}}\tabularnewline
+\midrule
+Dissolve bouillon in hot water and deglaze the pot if necessary. Add onions, beef, and sauce directly to the pot (no trivet). Stir to coat. Cover with a glass lid or the pressure lid set to venting. Set to slow cook on High (More) for 7--8~hours. Begin checking for tenderness after 6~hours; continue cooking until fork-tender but still holding together.& \parbox[t]{\recipeingredientblockwidth}{\begin{tabular}[t]{@{}>{\raggedleft\arraybackslash}p{\recipeamountwidth}@{\hspace{\recipeamountunitgap}}>{\raggedright\arraybackslash}p{\recipeunitwidth}@{\hspace{\recipeunitdescgap}}>{\raggedright\arraybackslash}p{\recipeingredientdescwidth}@{}}%
+2&\mbox{}&yellow onions, chopped\\
+1&tsp&Better Than Bouillon roasted beef base\\
+1/2&c&hot water\\
+\end{tabular}}\tabularnewline
+\midrule
+Remove beef and skim excess fat from the sauce. Set pot to sauté and simmer uncovered until glossy and sufficiently concentrated to coat the beef. Stir in gochujang and honey. Turn off heat and add rice vinegar and toasted sesame oil. Adjust salt, sweetness, and acidity to taste. Gently return beef to the pot and toss to coat.& \parbox[t]{\recipeingredientblockwidth}{\begin{tabular}[t]{@{}>{\raggedleft\arraybackslash}p{\recipeamountwidth}@{\hspace{\recipeamountunitgap}}>{\raggedright\arraybackslash}p{\recipeunitwidth}@{\hspace{\recipeunitdescgap}}>{\raggedright\arraybackslash}p{\recipeingredientdescwidth}@{}}%
+1&Tbsp&gochujang\\
+1&Tbsp&honey\\
+1&Tbsp&rice vinegar\\
+1&Tbsp&toasted sesame oil\\
+\end{tabular}}\tabularnewline
+\end{longtable}}
+
+\subsection*{Notes}
+
+\paragrcompact{Meal prep} Freeze beef in portions with its sauce. Reheat on the stove-top with water and vegetables as desired (\textit{e.g.}, Korean radish, carrots, zucchini, onions, shiitake mushrooms). Alternatively, add large chunks of potatoes, carrots, or Korean radish during the final 2--3~hours of slow cooking.
+
+\paragrcompact{Sauce consistency} The short ribs release considerable fat and gelatin. Skim fat before reducing; no cornstarch should be necessary. The sauce will thicken further when cooled.
+
+\paragrcompact{Cooking time} Suggested quantities and cooking times are untested. Actual cooking time and reduction depend on the cut of beef and the Instant Pot model.
+
+\end{document}
